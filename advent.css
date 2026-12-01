@@ -1,0 +1,55 @@
+/* Keep the supplied artwork whole; transparent doors sit over its hidden numbers. */
+#advent { background: radial-gradient(ellipse at 50% 0, #29304d66, transparent 55%), #150e17; }
+.advent-heading { padding-top: 54px; padding-bottom: 25px; text-align: center; }
+.advent-heading h1 { margin: 0; font: clamp(2.5rem, 5vw, 4rem)/1.1 var(--serif); }
+.advent-heading > p:last-child { max-width: 640px; margin: 20px auto 0; color: var(--muted); font-size: 1rem; }
+.advent-content.wrap { width: min(1440px, calc(100% - 48px)); padding-bottom: 60px; }
+.advent-status { display: flex; justify-content: center; align-items: center; gap: 12px; padding: 15px 20px; border: 1px solid #6f526c; border-radius: 12px; background: #302038; }
+.advent-status p { margin: 0; font-size: 1rem; color: #fff0e4; }
+.advent-status-icon { color: #eed29c; font-size: 1.8rem; line-height: 1; }
+.advent-time-note, .advent-picture-hint { color: var(--muted); font-size: .875rem; text-align: center; margin: 14px 0 20px; }
+.advent-launcher-notice { margin: 0 0 22px; padding: 16px 20px; border-left: 3px solid #d6b17b; border-radius: 6px; background: #d6b17b12; color: #e8d5c6; font-size: 1rem; line-height: 1.6; }
+.advent-launcher-notice strong { color: #ffe4a2; }
+.advent-scroll { overflow-x: auto; border: 1px solid #65506d; border-radius: 14px; box-shadow: 0 20px 50px #0004; }
+.advent-picture { position: relative; min-width: 740px; }
+.advent-picture > img { display: block; width: 100%; height: auto; }
+.advent-doors { position: absolute; inset: 0; }
+.advent-door { position: absolute; transform: translate(-50%, -50%); width: 4.4%; height: 7.8%; min-width: 44px; min-height: 44px; padding: 0; border: 2px solid transparent; border-radius: 50%; background: transparent; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.advent-door:disabled { cursor: default; pointer-events: none; }
+.advent-door.is-opened { border-color: #b2e3cb99; background: #124a3520; }
+.advent-door.is-missed { border-color: #b9adb799; background: #51465420; }
+.advent-door-mark { position: absolute; right: -5px; top: -5px; display: none; width: 22px; height: 22px; border: 1px solid currentColor; border-radius: 50%; font: 700 14px/20px system-ui, sans-serif; box-shadow: 0 2px 5px #0006; }
+.advent-door.is-opened .advent-door-mark { display: block; color: #d0f9e2; background: #205841; }
+.advent-door.is-missed .advent-door-mark { display: block; color: #eee0e6; background: #514654; }
+.advent-legend { display: flex; justify-content: center; gap: 24px; color: var(--muted); font-size: .875rem; }
+.advent-legend span { display: flex; align-items: center; gap: 7px; }
+.advent-legend b { display: inline-grid; place-items: center; width: 23px; height: 23px; border-radius: 50%; font-family: system-ui, sans-serif; }
+.advent-legend-opened { background: #205841; color: #d0f9e2; }
+.advent-legend-missed { background: #514654; color: #eee0e6; }
+.advent-progress-note { color: var(--muted); font-size: .875rem; text-align: center; margin: 10px 0 22px; }
+.advent-door:focus-visible { outline: none; }
+.advent-door:focus-visible::after { content: ''; position: absolute; inset: -6px; border: 2px solid #fff4d4; border-radius: 4px; pointer-events: none; }
+.advent-picture-hint { margin-top: 18px; }
+.advent-picture-hint span { display: none; }
+.advent-dialog { position: fixed; inset: 0; width: min(480px, calc(100% - 32px)); max-height: calc(100dvh - 40px); overflow-y: auto; box-sizing: border-box; margin: auto; padding: 40px 30px 28px; border: 1px solid #97728e; border-radius: 20px; background: radial-gradient(ellipse at top, #48304c, #211523 80%); color: #fff0e4; text-align: center; box-shadow: 0 24px 80px #0008; }
+.advent-dialog::backdrop { background: #090713bb; backdrop-filter: blur(5px); }
+.advent-dialog h2 { font: 2.3rem/1.15 var(--serif); margin: 12px 0 18px; }
+.advent-dialog p { font-size: 1rem; }
+.advent-dialog .eyebrow { font-size: .875rem; color: #f0c2cb; }
+.advent-dialog form { margin: 0; }
+.advent-close { position: absolute; right: 8px; top: 8px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: transparent; color: #fff0e4; font-size: 1.75rem; cursor: pointer; }
+.advent-close:hover { background: #ffffff12; }
+.advent-dialog .advent-code-label { margin: 24px 0 10px; font-size: .875rem; color: #e5c4cd; }
+.advent-dialog .advent-launcher-note { margin: 22px 0 0; padding-top: 16px; border-top: 1px solid #97728e66; color: #e8d5c6; font-size: .875rem; line-height: 1.6; }
+.advent-launcher-note strong { color: #ffe4a2; }
+.advent-code { display: block; padding: 16px; margin-bottom: 20px; border: 1px dashed #c6a17d; border-radius: 10px; background: #0d091155; font-size: 1.4rem; color: #ffe4a2; white-space: pre-wrap; overflow-wrap: anywhere; user-select: all; }
+.advent-copy-status { margin-bottom: 0; color: #e5c4cd; }
+.advent-copy-status:empty { display: none; }
+@media (max-width: 760px) {
+  .advent-content.wrap { width: calc(100% - 28px); }
+  .advent-heading { padding-top: 36px; }
+  .advent-heading h1 { font-size: 2.5rem; }
+  .advent-status { align-items: flex-start; padding: 14px; }
+  .advent-picture-hint span { display: block; margin-top: 6px; }
+  .advent-dialog { padding-inline: 22px; }
+}

@@ -15,6 +15,7 @@
 <link rel="stylesheet" href="quests.css?v=5">
 <link rel="stylesheet" href="redesign.css?v=2">
 <link rel="stylesheet" href="inner-pages.css?v=3">
+<link rel="stylesheet" href="advent.css?v=3">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -28,6 +29,7 @@
     <a href="#waitlist" data-route="waitlist">Waitlist</a>
     <a href="#socials" data-route="socials">Socials</a>
     <a href="#map" data-route="map">Map</a>
+    <a href="#advent" data-route="advent">Advent calendar</a>
     <!-- EDIT TEXT: Quests and reputation dropdown labels and destinations. -->
     <div class="schedule-dropdown">
       <button class="schedule-menu-button" id="quest-rep-menu-button" type="button" aria-expanded="false" aria-controls="quest-rep-menu">Quests/Rep</button>
@@ -93,6 +95,28 @@
       <div class="community-invite"><img src="assets/rose.svg" alt="" loading="lazy"><p>There’s a place for you among the Roses.</p><a class="button button-primary" data-link="communityDiscord" href="#socials">Join our community Discord</a><a class="community-secondary" href="#waitlist">Interested in the club? Meet the Roses</a></div>
     </div>
   </section>
+</section>
+<section class="view" id="advent" data-view="advent" aria-labelledby="advent-title">
+  <div class="advent-heading wrap">
+    <p class="eyebrow">Nalya Legacy · 1–25 December</p>
+    <h1 id="advent-title">A little Christmas <em>magic.</em></h1>
+    <p>Find today’s hidden number in the picture and open a little gift for your next adventure.</p>
+  </div>
+  <div class="advent-content wrap">
+    <div class="advent-status" role="status" aria-live="polite" aria-atomic="true"><span class="advent-status-icon" aria-hidden="true">✧</span><p id="advent-status">Preparing your calendar…</p></div>
+    <p class="advent-time-note" id="advent-time-note">Doors follow your device’s local date and change at midnight. Only the current day can be opened.</p>
+    <aside class="advent-launcher-notice" aria-label="Launcher code timing"><strong>Launcher codes use UTC+1.</strong> Code availability and validity in the launcher follow UTC+1, regardless of your local timezone. Only this website’s calendar follows your local date. Opening a door does not change when its code is valid.</aside>
+    <div class="advent-legend" aria-label="Calendar marks"><span><b class="advent-legend-opened" aria-hidden="true">✓</b> Opened</span><span><b class="advent-legend-missed" aria-hidden="true">−</b> Missed day</span></div>
+    <p class="advent-progress-note" id="advent-progress-note">Marks remember opened popups in this browser, rather than redemption in the game.</p>
+    <div class="advent-scroll" tabindex="0" role="region" aria-label="Advent calendar picture. On small screens, scroll sideways to explore." aria-describedby="advent-picture-hint">
+      <div class="advent-picture">
+        <img src="assets/advent-calendar.jpg" alt="A snowy Nalya Legacy Christmas scene with two horses, riders, cabins and presents. Numbers 1 to 25 are hidden throughout the picture." width="1672" height="941" loading="lazy" decoding="async">
+        <div class="advent-doors" id="advent-doors" role="group" aria-label="Hidden Advent calendar doors"></div>
+      </div>
+    </div>
+    <p class="advent-picture-hint" id="advent-picture-hint">Look closely — a number is tucked into every corner. <span>On small screens, swipe across the picture to explore.</span></p>
+    <noscript><p>Please enable JavaScript to open the daily Advent calendar door.</p></noscript>
+  </div>
 </section>
 <!-- EDIT TEXT: Database page introduction, search tips, archive notes, and attribution. Item and category data is in data/. -->
 <section class="view" id="database" data-view="database">
@@ -1299,19 +1323,30 @@
     <p class="table-hint">Choose a day, or see the full week at a glance. All times are UTC+1.</p><div class="table-scroll"><table class="schedule-table championship-table" id="champ-table"><caption>Championship locations by hour and day</caption></table></div><div class="champ-note"><span class="rose-mark">𓆩♡𓆪</span><p>This schedule is available in 2018 version</p></div></div>
 </section>
 <!-- EDIT TEXT: Privacy, external links, cookies, and game affiliation note. Review if site features change. -->
-<section class="view" id="privacy" data-view="privacy"><div class="page-banner"><div class="wrap"><p class="eyebrow">A small privacy note</p><h1>Clear skies,<br><em>clear choices.</em></h1><p>This fan site is a static information page. It has no accounts, forms, analytics, or advertising.</p></div></div><div class="wrap legal-copy"><h2>What this site does</h2><p>The site does not ask for or store personal information. It does not use analytics, advertising pixels, or a cookie banner. The database and schedule content are static files hosted with the site.</p><h2>Your wishlist</h2><p>Wishlist choices are saved only in your browser on this device. No account is needed and wishlist choices are not sent to a server. Clearing browser data removes them; they do not sync between browsers or devices. If browser storage is unavailable, choices last for the current page visit only.</p><h2>External links and images</h2><p>Some database and quest images load from external image hosts. Following Discord, TikTok, or source links takes you to services with their own privacy policies. Those services may receive your IP address and browser request details. This site does not control their data practices.</p><h2>Cookies</h2><p>This site does not set cookies or use storage for tracking. If a future version adds analytics, forms, embedded social content, or other tracking technologies, this notice will need to be reviewed before adding them.</p><h2>A note on the game</h2><p>Bad Roses is an unofficial, non-commercial fan community. All game names and related content belong to their respective owners. This site is not affiliated with or endorsed by the game publisher. Review the applicable game-service license before adding monetization.</p><h2>Terms</h2><p>This version is an informational fan site with no accounts, payments, submissions, or other user transactions, so it does not include separate terms of service. Revisit this if the site later adds interactive services or monetization.</p><p class="small-note">This is general information about the features currently included on this site, not legal advice.</p></div></section>
+<section class="view" id="privacy" data-view="privacy"><div class="page-banner"><div class="wrap"><p class="eyebrow">A small privacy note</p><h1>Clear skies,<br><em>clear choices.</em></h1><p>This fan site is a static information page. It has no accounts, forms, analytics, or advertising.</p></div></div><div class="wrap legal-copy"><h2>What this site does</h2><p>The site does not ask for or store personal information. It does not use analytics, advertising pixels, or a cookie banner. The database and schedule content are static files hosted with the site.</p><h2>Your wishlist</h2><p>Wishlist choices are saved only in your browser on this device. No account is needed and wishlist choices are not sent to a server. Clearing browser data removes them; they do not sync between browsers or devices. If browser storage is unavailable, choices last for the current page visit only.</p><h2>Advent calendar</h2><p>The calendar uses the local date on your device. Opened-day marks are saved in this browser on this device; they do not sync between devices and are removed when browser data is cleared. Marks record opened popups, not code redemption in the game.</p><h2>External links and images</h2><p>Some database and quest images load from external image hosts. Following Discord, TikTok, or source links takes you to services with their own privacy policies. Those services may receive your IP address and browser request details. This site does not control their data practices.</p><h2>Cookies</h2><p>This site does not set cookies or use storage for tracking. If a future version adds analytics, forms, embedded social content, or other tracking technologies, this notice will need to be reviewed before adding them.</p><h2>A note on the game</h2><p>Bad Roses is an unofficial, non-commercial fan community. All game names and related content belong to their respective owners. This site is not affiliated with or endorsed by the game publisher. Review the applicable game-service license before adding monetization.</p><h2>Terms</h2><p>This version is an informational fan site with no accounts, payments, submissions, or other user transactions, so it does not include separate terms of service. Revisit this if the site later adds interactive services or monetization.</p><p class="small-note">This is general information about the features currently included on this site, not legal advice.</p></div></section>
 </main>
-<footer class="site-footer"><div class="wrap footer-top"><a class="brand footer-brand" href="#home"><img src="assets/bad%20roses%20logo.png" alt=""><span>Bad Roses<small>Grow together on Jorvik</small></span></a><nav aria-label="Footer navigation"><div><span>Discover</span><a href="#database">Database &amp; wishlist</a><a href="#map">Map of Jorvik</a><a href="#quests">Quest guides</a></div><div><span>Plan your ride</span><a href="#spirit">Find Spirit</a><a href="#championship">Championships</a><a href="#reputation">Reputations</a></div><div><span>The community</span><a href="#socials">Our socials</a><a href="#waitlist">Join the waitlist</a><a href="#privacy">Privacy</a></div></nav></div><div class="wrap footer-bottom"><span>© <span id="year"></span> Bad Roses · Community site</span><span>An unofficial fan community. Made with a little rose magic.</span></div></footer>
+<footer class="site-footer"><div class="wrap footer-top"><a class="brand footer-brand" href="#home"><img src="assets/bad%20roses%20logo.png" alt=""><span>Bad Roses<small>Grow together on Jorvik</small></span></a><nav aria-label="Footer navigation"><div><span>Discover</span><a href="#database">Database &amp; wishlist</a><a href="#map">Map of Jorvik</a><a href="#quests">Quest guides</a></div><div><span>Plan your ride</span><a href="#spirit">Find Spirit</a><a href="#championship">Championships</a><a href="#advent">Advent calendar</a><a href="#reputation">Reputations</a></div><div><span>The community</span><a href="#socials">Our socials</a><a href="#waitlist">Join the waitlist</a><a href="#privacy">Privacy</a></div></nav></div><div class="wrap footer-bottom"><span>© <span id="year"></span> Bad Roses · Community site</span><span>An unofficial fan community. Made with a little rose magic.</span></div></footer>
 <script src="site-config.js"></script>
 <script src="wishlist.js?v=1" defer></script>
 <script src="catalogue.js?v=17" defer></script>
-<script src="app.js?v=redesign-1" defer></script>
+<script src="app.js?v=redesign-2" defer></script>
 
 <script src="map.js" defer></script>
 <script src="schedule-menu.js?v=2" defer></script>
 <script src="navigation.js?v=2" defer></script>
 <script src="inner-pages.js?v=2" defer></script>
 <script src="quests.js?v=6" defer></script>
+<script src="advent-config.js?v=3" defer></script>
+<script src="advent.js?v=2" defer></script>
+<dialog id="advent-dialog" class="advent-dialog" aria-labelledby="advent-dialog-title" aria-describedby="advent-dialog-message advent-dialog-timing">
+  <form method="dialog"><button type="submit" class="advent-close" aria-label="Close Advent gift" autofocus>×</button></form>
+  <p class="eyebrow">A gift from Nalya Legacy</p>
+  <h2 id="advent-dialog-title"></h2>
+  <p id="advent-dialog-message"></p>
+  <div id="advent-code-gift" hidden><p id="advent-reward" hidden></p><p class="advent-code-label">Your in-game code</p><code id="advent-code" class="advent-code"></code><button type="button" class="button button-primary" id="advent-copy">Copy code</button></div>
+  <p class="advent-launcher-note" id="advent-dialog-timing"><strong>Launcher codes use UTC+1.</strong> Availability and validity follow UTC+1. Only the website’s calendar follows your local date.</p>
+  <p class="advent-copy-status" id="advent-copy-status" role="status" aria-live="polite"></p>
+</dialog>
 <dialog id="catalogue-dialog" class="catalogue-dialog" aria-labelledby="catalogue-dialog-title"><button type="button" class="catalogue-dialog-close" id="catalogue-dialog-close" aria-label="Close item details" autofocus>×</button><div id="catalogue-dialog-content" class="catalogue-dialog-content"></div></dialog>
 </body>
 </html>

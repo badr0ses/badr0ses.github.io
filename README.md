@@ -1,6 +1,22 @@
 
 # Bad Roses
 
+## Advent calendar
+
+The **Advent calendar** navigation link opens `#advent`. It uses the supplied original artwork at `assets/advent-calendar.jpg`; the annotated reference is not published.
+
+`advent-config.js` sets the event year (2026) and contains the owner's 25 supplied codes, reward names and item IDs. Each daily popup shows the matching reward name and code. No redemption codes have been generated. An empty slot displays a check-back-later message in the daily popup.
+
+Each visitor can open only their current local day from December 1 through 25 of the configured year. Doors change at midnight in their device's timezone, including while the page remains open. Past and future days stay locked, and the calendar is closed outside the event. The code popup includes a copy button and manual-copy fallback. On phones, the full picture scrolls horizontally to keep its numbers readable.
+
+Opened popups get a green checkmark; past unopened days get a muted missed mark. Progress saves per event year in browser local storage and updates across tabs. Storage failure falls back to marks for the current visit. These marks track opening a popup, not redeeming in the game.
+
+A notice above the calendar and in every daily popup explains that launcher code availability and validity follow UTC+1. Only website door unlocking follows each visitor's local date; opening a door does not change the launcher's code validity.
+
+This static site uses the device clock for the visitor experience. It cannot enforce trusted dates or keep codes secret from someone inspecting downloaded files; strict release secrecy would require a server. Game-side redemption rules remain separate.
+
+Run `node scripts/check-advent.cjs` to check every day, local timezone boundaries, locked doors, supplied codes, empty-code fallback and midnight rollover. Local test previews in `tmp/` are ignored by Git and are not published.
+
 ## Uploading website updates to GitHub
 
 This folder is connected to `https://github.com/badr0ses/badr0ses.github.io.git` on branch `main`. Keep `index.html`, the JavaScript/CSS files, `assets/`, and `data/` at the repository root.
